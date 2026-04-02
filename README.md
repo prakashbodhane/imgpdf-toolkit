@@ -2,8 +2,6 @@
 
 A modern, secure web application for converting, merging, extracting, and processing PDF and image files. Built with React 18 and Express.js.
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
@@ -249,6 +247,6 @@ npm start
 
 ---
 
-## License
+## Author
 
-This project is licensed under the MIT License.
+Your Name - [Prakash Bodhane](https://github.com/PrakashBodhane)
